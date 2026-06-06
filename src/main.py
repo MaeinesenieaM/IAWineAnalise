@@ -1,0 +1,1 @@
+print("ALGUEM PEDE AJUDA!")
